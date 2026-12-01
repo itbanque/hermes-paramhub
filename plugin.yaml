@@ -1,0 +1,12 @@
+name: paramhub
+kind: model-provider
+version: 0.1.0
+description: "ParamHub as a model provider: Kimi and GLM models, pay per token"
+author: ParamHub
+homepage: https://paramhub.com/guides/hermes-agent
+requires_hermes: ">=0.23.3"
+requires_env:
+  - name: PARAMHUB_API_KEY
+    description: ParamHub API key
+    url: https://paramhub.com/dashboard/keys
+    secret: true
